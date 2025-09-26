@@ -1,0 +1,7 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- AyuraCare Logo - Simple Ayurvedic-inspired design -->
+  <circle cx="16" cy="16" r="14" fill="#059669" stroke="#047857" stroke-width="2"/>
+  <path d="M16 8 L20 16 L16 24 L12 16 Z" fill="white"/>
+  <circle cx="16" cy="16" r="4" fill="#059669"/>
+  <circle cx="16" cy="16" r="2" fill="white"/>
+</svg>
